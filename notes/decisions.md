@@ -12,7 +12,7 @@
 | D6 | 예제 데이터 fixture는 새 형식으로만 바꿨다(locale 행 + 페이지 31개 `locale` · `wagtailsearch.*` → `wagtailsearchpromotions.*` 6행 · 그룹 페이지 권한 6행 · 폼 제출 `form_data` JSON) | 8.1에서 `load_initial_data`가 실패한다(P5). 값은 그대로 — 테스트의 데이터 항목이 원본 기대값과 같다 | 정함 |
 | D7 | modeladmin 메뉴 → snippets `SnippetViewSetGroup`(같은 메뉴 이름 · 순서). People 목록의 `thumb_image` 칸은 뺐다. 메뉴 아이콘은 Wagtail 기본 아이콘(`tag` · `list-ul` · `group`) | modeladmin은 6.0에서 삭제 · `fa-*` 아이콘은 wagtailfontawesome과 함께 사라짐. 관리 화면은 범위 밖(기동만) | 정함(범위 밖) |
 | D8 | 아이콘 글꼴(wagtailfontawesome) 대신 Font Awesome 4.7 글리프를 인라인 SVG(바닥글 · 길잡이)와 CSS mask(홈 히어로 버튼 `main.css`)로 그린다 | wagtailfontawesome은 8.1에서 안 돈다(P6). 같은 글리프(SIL OFL 1.1)라 크기 · 자리가 같다 — 스크린숏 차이는 안티에일리어싱뿐 | 정함 |
-| D9 | jQuery 1.12.4 · bootstrap.js 3.3.7 · html5shiv · respond.js를 지우고 `static/js/navigation.js`(바닐라 JS)로 ☰ 접기(0.35초 높이 전환 포함)와 하위 메뉴 열기만 재현 | P7. 마크업 · CSS 클래스는 그대로(bootstrap.min.css 3.3.7은 남김) | 정함 · ☰ 실제 클릭이 원본과 같음(`notes/report.md` 4절) |
+| D9 | jQuery 1.12.4 · bootstrap.js 3.3.7 · html5shiv · respond.js를 지우고 `static/js/navigation.js`(바닐라 JS)로 ☰ 접기(0.35초 높이 전환 포함 — 원본 `main.css`의 `nav { display: none; }` 때문에 전환은 원본처럼 보이지 않고 한 번에 열린다)와 하위 메뉴 열기만 재현 | P7. 마크업 · CSS 클래스는 그대로(bootstrap.min.css 3.3.7은 남김) | 정함 · ☰ 실제 클릭(Claude)과 사람 확인 6항목이 원본과 같음(`notes/report.md` 4절) |
 | D10 | Django 6.1의 `EMAIL_BACKEND` 지원 중단 경고(`RemovedInDjango2028Warning`)는 남겼다 | 2028년까지 동작한다. `-Wa` 테스트에서 이것 하나만 나옴(나머지는 Wagtail 내부 ResourceWarning) | **물음** — `MAILERS`로 지금 옮길지 |
 | D11 | `requirements/production.txt`(Elasticsearch 5 등)는 그대로 | 이 실습의 완료 조건(로컬 · database 검색) 밖 — 배포 때 후속 과제(`notes/problems.md`) | 정함 |
 | D12 | `requirements/base.txt`는 범위(`>=8.1,<8.2` 등)만 적었고 잠금 파일은 `notes/lock-py312.txt`(pip freeze 41개)에 남겼다 | `requirements/` 파일을 새로 만드는 일은 사람이 정한다 | **물음** — `requirements/`로 옮길지 |
