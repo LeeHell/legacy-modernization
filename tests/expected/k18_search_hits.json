@@ -1,0 +1,12 @@
+{
+  "bread": [
+    0,
+    1,
+    2
+  ],
+  "sample_data": {
+    "chocolate": 2,
+    "london": 1,
+    "circus": 1
+  }
+}

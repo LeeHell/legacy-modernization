@@ -1,0 +1,77 @@
+{
+  "/blog/": {
+    "lines": [
+      "Home",
+      "Blog"
+    ],
+    "links": [
+      [
+        "Home",
+        "/"
+      ]
+    ]
+  },
+  "/blog/wild-yeast/": {
+    "lines": [
+      "Home",
+      "Blog",
+      "Tracking Wild Yeast"
+    ],
+    "links": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ]
+    ]
+  },
+  "/breads/bagel/": {
+    "lines": [
+      "Home",
+      "Breads",
+      "Bagel"
+    ],
+    "links": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Breads",
+        "/breads/"
+      ]
+    ]
+  },
+  "/locations/reykjavik/": {
+    "lines": [
+      "Home",
+      "Locations",
+      "Reykjavik"
+    ],
+    "links": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ]
+    ]
+  },
+  "/about/": {
+    "lines": [
+      "Home",
+      "About"
+    ],
+    "links": [
+      [
+        "Home",
+        "/"
+      ]
+    ]
+  }
+}

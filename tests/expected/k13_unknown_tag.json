@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    [
+      "/blog/",
+      302
+    ]
+  ],
+  "final_status": 200,
+  "message": [
+    "There are no blog posts tagged with \"nope\""
+  ]
+}

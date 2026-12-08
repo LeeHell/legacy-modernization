@@ -1,0 +1,33 @@
+{
+  "button_text": [
+    "Toggle navigation"
+  ],
+  "menu_links": [
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ],
+  "has_script": true,
+  "missing_scripts": []
+}

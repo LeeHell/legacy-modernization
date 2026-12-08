@@ -1,0 +1,14 @@
+{
+  "empty": [
+    "Search results",
+    "You didn’t search for anything!"
+  ],
+  "none": [
+    "Search results",
+    "You didn’t search for anything!"
+  ],
+  "no_match": [
+    "Search results",
+    "No results found"
+  ]
+}
