@@ -1,0 +1,43 @@
+/*
+ * Icons — replaces the FontAwesome icon font (wagtailfontawesome) with inline SVG.
+ * Glyph outlines: Font Awesome 4.7 by Dave Gandy - http://fontawesome.io - SIL OFL 1.1
+ * The rules below reproduce the Font Awesome 4.7 sizing (.fa-lg, .fa-stack, .fa-stack-1x/2x, .fa-inverse)
+ * so the footer and breadcrumb icons keep the same size, position and colour.
+ * Each SVG's viewBox is one em box of the font (ascent 1536 + descent 256 = 1792 units).
+ */
+.fa-lg {
+  font-size: 1.33333em;
+  line-height: .75em;
+  vertical-align: -15%;
+}
+.fa-stack {
+  position: relative;
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  line-height: 2em;
+  vertical-align: middle;
+}
+.fa-stack-1x,
+.fa-stack-2x {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  fill: currentColor;
+}
+.fa-stack-2x {
+  top: 0;
+  height: 2em;
+}
+.fa-stack-1x {
+  top: .5em;
+  height: 1em;
+}
+.fa-inverse {
+  color: #fff;
+}
+.fa-icon {
+  display: inline-block;
+  vertical-align: -0.142857em; /* descent 256 / 1792 */
+  fill: currentColor;
+}

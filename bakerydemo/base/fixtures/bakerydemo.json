@@ -1,5 +1,12 @@
 [
 {
+  "model": "wagtailcore.locale",
+  "pk": 1,
+  "fields": {
+    "language_code": "en"
+  }
+},
+{
   "model": "base.people",
   "pk": 1,
   "fields": {
@@ -1133,34 +1140,40 @@
   "model": "wagtailforms.formsubmission",
   "pk": 1,
   "fields": {
-    "form_data": "{\"purpose\": \"Feedback\", \"subject\": \"What's up?\", \"body\": \"Love what you guys are doing with the site so far.\", \"your_name\": \"Scot Hacker\", \"your_email\": \"shacker@birdhouse.org\"}",
+    "form_data": {
+      "purpose": "Feedback",
+      "subject": "What's up?",
+      "body": "Love what you guys are doing with the site so far.",
+      "your_name": "Scot Hacker",
+      "your_email": "shacker@birdhouse.org"
+    },
     "page": 69,
     "submit_time": "2019-02-15T16:56:48.939Z"
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 1,
   "fields": {
     "query_string": "chocolate"
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 2,
   "fields": {
     "query_string": "london"
   }
 },
 {
-  "model": "wagtailsearch.query",
+  "model": "wagtailsearchpromotions.query",
   "pk": 3,
   "fields": {
     "query_string": "circus"
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 1,
   "fields": {
     "query": 1,
@@ -1169,7 +1182,7 @@
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 2,
   "fields": {
     "query": 2,
@@ -1178,7 +1191,7 @@
   }
 },
 {
-  "model": "wagtailsearch.querydailyhits",
+  "model": "wagtailsearchpromotions.querydailyhits",
   "pk": 3,
   "fields": {
     "query": 3,
@@ -1455,7 +1468,11 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "add"
+    "permission": [
+      "add_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1466,7 +1483,11 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "edit"
+    "permission": [
+      "change_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1477,7 +1498,11 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "publish"
+    "permission": [
+      "publish_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1488,7 +1513,11 @@
       "Editors"
     ],
     "page": 1,
-    "permission_type": "add"
+    "permission": [
+      "add_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1499,7 +1528,11 @@
       "Editors"
     ],
     "page": 1,
-    "permission_type": "edit"
+    "permission": [
+      "change_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1510,7 +1543,11 @@
       "Moderators"
     ],
     "page": 1,
-    "permission_type": "lock"
+    "permission": [
+      "lock_page",
+      "wagtailcore",
+      "page"
+    ]
   }
 },
 {
@@ -1539,7 +1576,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": null,
-    "latest_revision_created_at": null
+    "latest_revision_created_at": null,
+    "locale": 1
   }
 },
 {
@@ -1568,7 +1606,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T11:34:11.560Z",
-    "latest_revision_created_at": "2019-03-22T06:54:24.677Z"
+    "latest_revision_created_at": "2019-03-22T06:54:24.677Z",
+    "locale": 1
   }
 },
 {
@@ -1597,7 +1636,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:21.882Z",
-    "latest_revision_created_at": "2019-02-25T08:27:47.625Z"
+    "latest_revision_created_at": "2019-02-25T08:27:47.625Z",
+    "locale": 1
   }
 },
 {
@@ -1626,7 +1666,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:21.931Z",
-    "latest_revision_created_at": "2019-02-23T08:31:07.640Z"
+    "latest_revision_created_at": "2019-02-23T08:31:07.640Z",
+    "locale": 1
   }
 },
 {
@@ -1655,7 +1696,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:21.980Z",
-    "latest_revision_created_at": "2019-02-23T08:14:23.196Z"
+    "latest_revision_created_at": "2019-02-23T08:14:23.196Z",
+    "locale": 1
   }
 },
 {
@@ -1684,7 +1726,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.029Z",
-    "latest_revision_created_at": "2019-02-23T08:10:31.068Z"
+    "latest_revision_created_at": "2019-02-23T08:10:31.068Z",
+    "locale": 1
   }
 },
 {
@@ -1713,7 +1756,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.127Z",
-    "latest_revision_created_at": "2019-02-23T08:01:54.867Z"
+    "latest_revision_created_at": "2019-02-23T08:01:54.867Z",
+    "locale": 1
   }
 },
 {
@@ -1742,7 +1786,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.180Z",
-    "latest_revision_created_at": "2019-02-23T08:04:51.407Z"
+    "latest_revision_created_at": "2019-02-23T08:04:51.407Z",
+    "locale": 1
   }
 },
 {
@@ -1771,7 +1816,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.274Z",
-    "latest_revision_created_at": "2019-02-23T08:01:15.242Z"
+    "latest_revision_created_at": "2019-02-23T08:01:15.242Z",
+    "locale": 1
   }
 },
 {
@@ -1800,7 +1846,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.655Z",
-    "latest_revision_created_at": "2019-02-23T08:28:25.337Z"
+    "latest_revision_created_at": "2019-02-23T08:28:25.337Z",
+    "locale": 1
   }
 },
 {
@@ -1829,7 +1876,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:22.866Z",
-    "latest_revision_created_at": "2019-02-23T08:26:10.026Z"
+    "latest_revision_created_at": "2019-02-23T08:26:10.026Z",
+    "locale": 1
   }
 },
 {
@@ -1858,7 +1906,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:23.065Z",
-    "latest_revision_created_at": "2019-02-23T08:20:09.645Z"
+    "latest_revision_created_at": "2019-02-23T08:20:09.645Z",
+    "locale": 1
   }
 },
 {
@@ -1887,7 +1936,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T13:00:23.169Z",
-    "latest_revision_created_at": "2019-02-23T08:08:39.568Z"
+    "latest_revision_created_at": "2019-02-23T08:08:39.568Z",
+    "locale": 1
   }
 },
 {
@@ -1916,7 +1966,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T16:24:31.388Z",
-    "latest_revision_created_at": "2019-03-29T18:24:51.618Z"
+    "latest_revision_created_at": "2019-03-29T18:24:51.618Z",
+    "locale": 1
   }
 },
 {
@@ -1945,7 +1996,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T16:25:47.179Z",
-    "latest_revision_created_at": "2019-04-23T20:04:30.432Z"
+    "latest_revision_created_at": "2019-04-23T20:04:30.432Z",
+    "locale": 1
   }
 },
 {
@@ -1974,7 +2026,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T16:26:58.040Z",
-    "latest_revision_created_at": "2019-04-01T07:35:45.288Z"
+    "latest_revision_created_at": "2019-04-01T07:35:45.288Z",
+    "locale": 1
   }
 },
 {
@@ -2003,7 +2056,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T16:39:04.527Z",
-    "latest_revision_created_at": "2019-03-06T02:26:16.335Z"
+    "latest_revision_created_at": "2019-03-06T02:26:16.335Z",
+    "locale": 1
   }
 },
 {
@@ -2032,7 +2086,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-10T16:39:55.909Z",
-    "latest_revision_created_at": "2019-03-29T17:50:19.047Z"
+    "latest_revision_created_at": "2019-03-29T17:50:19.047Z",
+    "locale": 1
   }
 },
 {
@@ -2061,7 +2116,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-11T23:10:22.386Z",
-    "latest_revision_created_at": "2019-03-29T17:33:10.041Z"
+    "latest_revision_created_at": "2019-03-29T17:33:10.041Z",
+    "locale": 1
   }
 },
 {
@@ -2090,7 +2146,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-11T23:13:20.488Z",
-    "latest_revision_created_at": "2019-03-29T18:03:09.098Z"
+    "latest_revision_created_at": "2019-03-29T18:03:09.098Z",
+    "locale": 1
   }
 },
 {
@@ -2119,7 +2176,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-11T23:15:58.149Z",
-    "latest_revision_created_at": "2019-03-29T17:29:33.457Z"
+    "latest_revision_created_at": "2019-03-29T17:29:33.457Z",
+    "locale": 1
   }
 },
 {
@@ -2148,7 +2206,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-15T07:42:52.978Z",
-    "latest_revision_created_at": "2019-03-29T06:19:57.009Z"
+    "latest_revision_created_at": "2019-03-29T06:19:57.009Z",
+    "locale": 1
   }
 },
 {
@@ -2177,7 +2236,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-15T16:55:56.085Z",
-    "latest_revision_created_at": "2019-02-15T17:08:05.684Z"
+    "latest_revision_created_at": "2019-02-15T17:08:05.684Z",
+    "locale": 1
   }
 },
 {
@@ -2208,7 +2268,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-17T07:51:47.230Z",
-    "latest_revision_created_at": "2019-02-22T07:57:12.151Z"
+    "latest_revision_created_at": "2019-02-22T07:57:12.151Z",
+    "locale": 1
   }
 },
 {
@@ -2239,7 +2300,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-21T08:07:11.832Z",
-    "latest_revision_created_at": "2019-03-29T06:52:34.448Z"
+    "latest_revision_created_at": "2019-03-29T06:52:34.448Z",
+    "locale": 1
   }
 },
 {
@@ -2270,7 +2332,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-21T08:12:04.176Z",
-    "latest_revision_created_at": "2019-03-29T06:58:56.151Z"
+    "latest_revision_created_at": "2019-03-29T06:58:56.151Z",
+    "locale": 1
   }
 },
 {
@@ -2301,7 +2364,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-21T08:17:21.604Z",
-    "latest_revision_created_at": "2019-04-01T07:35:26.199Z"
+    "latest_revision_created_at": "2019-04-01T07:35:26.199Z",
+    "locale": 1
   }
 },
 {
@@ -2332,7 +2396,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-03-17T07:03:16.637Z",
-    "latest_revision_created_at": "2019-03-17T07:47:50.894Z"
+    "latest_revision_created_at": "2019-03-17T07:47:50.894Z",
+    "locale": 1
   }
 },
 {
@@ -2363,7 +2428,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-03-22T06:31:05.324Z",
-    "latest_revision_created_at": "2019-04-23T20:03:47.050Z"
+    "latest_revision_created_at": "2019-04-23T20:03:47.050Z",
+    "locale": 1
   }
 },
 {
@@ -2394,7 +2460,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-11T23:10:22.386Z",
-    "latest_revision_created_at": "2019-03-29T18:05:47.930Z"
+    "latest_revision_created_at": "2019-03-29T18:05:47.930Z",
+    "locale": 1
   }
 },
 {
@@ -2425,7 +2492,8 @@
     "expired": false,
     "locked": false,
     "first_published_at": "2019-02-11T23:10:22.386Z",
-    "latest_revision_created_at": "2019-03-29T18:09:44.290Z"
+    "latest_revision_created_at": "2019-03-29T18:09:44.290Z",
+    "locale": 1
   }
 },
 {
